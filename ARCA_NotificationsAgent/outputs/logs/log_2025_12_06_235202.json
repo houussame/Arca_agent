@@ -1,0 +1,8 @@
+{
+  "sent_at": "2025-12-06T23:52:02.922229",
+  "updates": [
+    "\u203c\ufe0f Auditor detected MEDIUM risks: 1."
+  ],
+  "recommendation": "Medium-level conflicts detected. Review MEDIUM risks with the compliance team.",
+  "dry_run": true
+}

@@ -1,0 +1,27 @@
+research_task:
+  description: >
+    Extract and summarize all uploaded documents.
+    Analyze the provided content to produce a clean structured summary.
+  expected_output: >
+    A structured summary of the uploaded documents.
+  agent: researcher
+
+audit_task:
+  description: >
+    Analyze compliance risks based on the Researcher's output.
+    Detect vulnerabilities, violations, inconsistencies, and categorize risks.
+  expected_output: >
+    A detailed list of issues, compliance risks, and their categories.
+  agent: auditor
+  context:
+    - research_task
+
+generate_report_task:
+  description: >
+    Produce the final structured JSON report.
+    Include Research summary, Audit findings, Risk scoring, and Recommendations.
+  expected_output: >
+    A final JSON file saved in the /outputs folder containing the complete report.
+  agent: generator
+  context:
+    - audit_task

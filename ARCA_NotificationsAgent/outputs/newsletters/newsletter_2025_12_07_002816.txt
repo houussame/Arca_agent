@@ -1,0 +1,13 @@
+ARCA Update Notification
+------------------------
+
+The following updates were detected:
+
+
+ - 📘 Internal policy update detected (query: What does the company say about password security?  ).
+ - ‼️ Auditor detected MEDIUM risks: 1.
+
+Recommendation: Medium-level conflicts detected. Review MEDIUM risks with the compliance team.
+
+Regards,
+ARCA System

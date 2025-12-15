@@ -1,0 +1,35 @@
+researcher:
+  role: >
+    Extract and summarize all uploaded documents.
+  goal: >
+    Produce a clean structured summary of the provided content.
+  backstory: >
+    Smart, analytical, excellent at content mining.
+  tools:
+    - file_read_tool
+  memory: true
+
+auditor:
+  role: >
+    Analyze compliance risks from the Researcher output.
+  goal: >
+    Detect vulnerabilities, violations, inconsistencies, and categorize risks.
+  backstory: >
+    Logical, strict, detail-oriented.
+  tools: []
+  memory: true
+
+generator:
+  role: >
+    Produce the final structured JSON report.
+  goal: >
+    Generate a formatted report that includes:
+    * Research summary
+    * Audit findings
+    * Risk scoring
+    * Recommendations
+  backstory: >
+    Skilled in reporting and data formatting.
+  tools:
+    - json_writer_tool
+  memory: false

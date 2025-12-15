@@ -1,0 +1,15 @@
+{
+  "email": {
+    "sender": "ilham.aitsaid@gmail.com",
+    "app_password": "xlin ucdv xcat baww",
+    "receiver": "assiachebli34@gmail.com"
+  },
+  "frequency": "daily",
+  "subscribe_internal": true,
+  "subscribe_national": true,
+  "subscribe_international": true,
+  "subscribe_high_risk": true,
+  "attach_pdf": false,
+  "smtp_host": "smtp.gmail.com",
+  "smtp_port": 587
+}

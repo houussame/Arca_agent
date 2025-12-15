@@ -1,0 +1,1 @@
+CreateObject("Wscript.Shell").Run """C:\Users\mahli\anaconda3\pythonw.exe"" ""C:\Users\mahli\ARCA_researcher\ARCA_NotificationsAgent\watcher.py""", 0, False

@@ -1,0 +1,9 @@
+{
+  "sent_at": "2025-12-07T00:28:15.988373",
+  "updates": [
+    "\ud83d\udcd8 Internal policy update detected (query: What does the company say about password security?  ).",
+    "\u203c\ufe0f Auditor detected MEDIUM risks: 1."
+  ],
+  "recommendation": "Medium-level conflicts detected. Review MEDIUM risks with the compliance team.",
+  "dry_run": false
+}
